@@ -1,62 +1,159 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Tafeeda Tech Solutions - Verification</title>
-    <meta charset="UTF-8">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
-            padding: 40px;
-        }
-        .card {
-            max-width: 700px;
-            margin: auto;
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #0b3d91;
-        }
-        .verified {
-            color: green;
-            font-weight: bold;
-            font-size: 20px;
-        }
-        .section {
-            margin-top: 20px;
-        }
-        .label {
-            font-weight: bold;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AK SMART SOLUTIONS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #1a237e; color: #fff; padding: 20px 0; text-align: center; }
+    header img { height: 60px; }
+    header h1 { margin: 10px 0 5px; }
+    nav { background: #0d47a1; text-align: center; padding: 10px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 40px 20px; max-width: 1100px; margin: auto; }
+    h2 { color: #1a237e; margin-bottom: 20px; }
+    .slider { position: relative; max-width: 100%; height: 300px; overflow: hidden; border-radius: 10px; }
+    .slides { display: flex; width: 300%; animation: slide 15s infinite; }
+    .slides img { width: 100%; object-fit: cover; }
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      25% { transform: translateX(-100%); }
+      50% { transform: translateX(-200%); }
+      75% { transform: translateX(-100%); }
+      100% { transform: translateX(0); }
+    }
+    .services, .why-us { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #f5f5f5; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .card h3 { margin-top: 0; color: #0d47a1; }
+    footer { background: #0d47a1; color: white; text-align: center; padding: 20px; }
+    .contact-form { max-width: 600px; margin: auto; }
+    .contact-form input, .contact-form textarea, .contact-form button {
+      width: 100%; padding: 12px; margin-bottom: 10px; border-radius: 5px; border: 1px solid #ccc;
+    }
+    .contact-form button { background: #1a237e; color: white; border: none; cursor: pointer; }
+    .contact-form button:hover { background: #0d47a1; }
+    .social-links { margin-top: 15px; }
+    .social-links a {
+      color: white; margin: 0 10px; font-size: 22px; display: inline-block; transition: transform 0.3s;
+    }
+    .social-links a:hover { transform: scale(1.2); color: #ffcc00; }
+  </style>
 </head>
 <body>
 
-<div class="card">
-    <h1>Tafeeda Tech Solutions</h1>
-    <p>Vehicle Clearance Certificate</p>
-    
-    <div class="section">
-        <p class="verified">✅ VERIFIED DOCUMENT</p>
-    </div>
+<header>
+  <img src="logo.png" alt="AK Smart Solutions Logo">
+  <h1>AK SMART SOLUTIONS</h1>
+  <p>Redefining IT Support, Networking & Computer Supply</p>
+</header>
 
-    <div class="section">
-        <p><span class="label">Reference No:</span> TTS-846-33067</p>
-        <p><span class="label">Vehicle Make:</span> HOWO</p>
-        <p><span class="label">Model:</span> SINOTRUK 371HP</p>
-        <p><span class="label">Year:</span> 2010</p>
-        <p><span class="label">Condition:</span> Used</p>
-        <p><span class="label">Declared Value:</span> $6,250.00</p>
-        <p><span class="label">Verification Date:</span> 12 February 2026</p>
-    </div>
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#why">Why Us</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-    <div class="section">
-        <p>This document has been digitally verified by Tafeeda Tech Solutions.</p>
+<section>
+  <div class="slider">
+    <div class="slides">
+      <img src="slide1.jpg" alt="Modern IT Solutions">
+      <img src="slide2.jpg" alt="Networking & Security">
+      <img src="slide3.jpg" alt="Custom Hardware Supply">
     </div>
-</div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>At AK Smart Solutions, we are committed to providing innovative technology solutions tailored for businesses and individuals. 
+     With years of expertise in computer supply, IT support, networking, and general contracting, our goal is to empower organizations 
+     with the tools they need to operate efficiently and securely.</p>
+  <p>We combine technical know-how with professional service delivery, ensuring that our clients enjoy fast response times, 
+     reliable systems, and cost-effective solutions that drive growth. Our team is passionate about innovation and always 
+     stays up-to-date with the latest technology trends to serve you better.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Computer Supply & Hardware</h3>
+      <p>We provide high-quality desktops, laptops, and custom-built computers to suit your needs. 
+         Whether for business, education, or gaming, our solutions guarantee performance and durability. 
+         We also supply accessories and ensure every product is tested and optimized before delivery.</p>
+    </div>
+    <div class="card">
+      <h3>IT Support</h3>
+      <p>Round-the-clock technical support for businesses and individuals. From troubleshooting hardware/software issues to 
+         maintaining enterprise systems, our team ensures you stay operational without interruptions.</p>
+    </div>
+    <div class="card">
+      <h3>Web Design</h3>
+      <p>We design modern, responsive, and user-friendly websites that help your brand stand out online. 
+         Our services include e-commerce, business websites, and personal portfolios tailored to your goals.</p>
+    </div>
+    <div class="card">
+      <h3>Networking & CCTV</h3>
+      <p>Secure and scalable networking solutions for offices, schools, and enterprises. We also provide 
+         CCTV installation and monitoring systems to enhance your security and peace of mind.</p>
+    </div>
+    <div class="card">
+      <h3>General Contracting</h3>
+      <p>Beyond IT, we offer reliable contracting services, combining technology with infrastructure to deliver 
+         complete and efficient business solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>Why Choose Us</h2>
+  <div class="why-us">
+    <div class="card">
+      <h3>Professional Expertise</h3>
+      <p>Our team is made up of certified IT professionals who understand both local and global technology demands.</p>
+    </div>
+    <div class="card">
+      <h3>Customer-Centric Approach</h3>
+      <p>We prioritize our clients’ needs, ensuring personalized services that align with business objectives.</p>
+    </div>
+    <div class="card">
+      <h3>Reliable & Affordable</h3>
+      <p>We balance affordability with quality, making sure you get the best value for your investment.</p>
+    </div>
+    <div class="card">
+      <h3>End-to-End Solutions</h3>
+      <p>From hardware supply to software and networking, we provide a one-stop shop for all your technology needs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form class="contact-form" action="contact.php" method="POST">
+    <input type="text" name="name" placeholder="Your Full Name" required>
+    <input type="email" name="email" placeholder="Your Email Address" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; <span id="year"></span> AK SMART SOLUTIONS. All Rights Reserved.</p>
+  <div class="social-links">
+    <a href="https://facebook.com/YourPage" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://twitter.com/YourHandle" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://instagram.com/YourHandle" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://linkedin.com/company/YourCompany" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://wa.me/2348012345678" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 
 </body>
 </html>
